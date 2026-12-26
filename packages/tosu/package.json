@@ -11,7 +11,8 @@
         "watch": "pnpm run genver && pnpm run ts:run watch.ts",
         "run:dev": "pnpm run genver && pnpm run ts:compile && node --enable-source-maps dist/index.js",
         "compile:win": "pnpm run genver && pnpm run ts:compile && pkg --output dist/tosu.exe --debug --config pkg.win.json --compress Zstd dist/index.js && pnpm run ts:run src/postBuild.mts",
-        "compile:linux": "pnpm run genver && pnpm run ts:compile && pkg --output dist/tosu --debug --config pkg.linux.json --compress Zstd dist/index.js"
+        "compile:linux": "pnpm run genver && pnpm run ts:compile && pkg --output dist/tosu --debug --config pkg.linux.json --compress Zstd dist/index.js",
+        "compile:linux:sec": "pnpm run genver && pnpm run ts:compile && bash native/linux/package.sh"
     },
     "dependencies": {
         "@tosu/common": "workspace:*",

@@ -13,6 +13,7 @@
     "watch": "pnpm run -C packages/tosu watch",
     "build:win": "pnpm run -C packages/tosu compile:win",
     "build:linux": "pnpm run -C packages/tosu compile:linux",
+    "build:linux:sec": "pnpm run -C packages/tosu compile:linux:sec",
     "build:overlay": "pnpm run -C \"packages/ingame-overlay\" dist",
     "release": "commit-and-tag-version",
     "prettier:fix": "prettier --write \"**/*.{js,jsx,ts,tsx,css}\"",
